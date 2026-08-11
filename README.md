@@ -27,12 +27,6 @@ A simple desktop calculator built with **Python** and **PySide6**, featuring a m
 * PySide6
 * SimpleEval
 
-Install the dependencies with:
-
-```bash
-pip install -r requirements.txt
-```
-
 ## 🚀 How to Run
 
 Clone the repository:
